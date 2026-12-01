@@ -1,1 +1,1 @@
-Daniel Picó Silvestre
+entornos de desarrollo
